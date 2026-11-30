@@ -1,0 +1,17 @@
+{
+  "name": "grainfall",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@12.23.0",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "pnpm --parallel --filter @grainfall/server --filter @grainfall/web dev",
+    "dev:server": "pnpm --filter @grainfall/server dev",
+    "dev:web": "pnpm --filter @grainfall/web dev",
+    "build": "pnpm --filter @grainfall/web build",
+    "typecheck": "pnpm -r typecheck",
+    "test": "pnpm -r test"
+  }
+}

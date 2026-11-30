@@ -1,0 +1,9 @@
+packages:
+  - packages/*
+  - apps/*
+
+# esbuild's postinstall only pre-validates the platform binary, which is already
+# delivered through its optional dependency; skipping it is safe.
+allowBuilds:
+  esbuild: false
+  webgpu: false
